@@ -1,0 +1,17 @@
+{
+ "name": "rosb_amcl",
+ "group": "NAV_N",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "below odometry alone",
+ "metric": "online position RMSE m (lower is better)",
+ "value": 0.1261,
+ "chance": 3.5242,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.013,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 08:57",
+ "notes": "AMCL (adaptive Monte Carlo localisation; Fox 2003, Thrun et al. 2005), ROS 2 Humble package nav2_amcl; 87 s run, 50 m driven, 867 scans, output for 1.00 of the scans, largest error 0.62 m, final error 0.06 m (odometry 2.63 m), replay at 2x real time; 46 s CPU; seed 777"
+}
